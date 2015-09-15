@@ -1,6 +1,6 @@
-=== Concealed structures Gestion
+=== Gestion de la dissimulation desstructures  
 
-* /gp c concealed    # Concealed grid management
+* /gp c concealed    # Gestion de la dissimulation des structures.
 * /gp c concealed list   # Lister toutes les structures dissimulées.
 * /gp c concealed detail N # Voir les détails pour la structure N.
 * /gp c concealed reveal N  # Révélez la structure Nth de la liste.
