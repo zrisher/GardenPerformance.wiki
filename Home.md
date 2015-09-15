@@ -2,7 +2,7 @@ Garden Performance is designed to help server admins keep their servers running 
 Mod on [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=500304241)
 
 ### EARLY ALPHA:
-This is an early alpha release of this mod. Please do not use it unless you're helping test it. ** ### DO NOT USE on any worlds where you're not prepared to lose all your stuff - use this in test worlds. **
+This is an early alpha release of this mod. Please do not use it unless you're helping test it. ** **DO NOT USE** on any worlds where you're not prepared to lose all your stuff - use this in test worlds. **
 
 ### Features:
 * Concealment - unneeded grids are exported to XML and removed from the world, then added back in when players or controlled ships are nearby, need them for spawn, etc. For a full description type "/gp c" in game.
