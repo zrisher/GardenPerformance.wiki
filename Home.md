@@ -11,7 +11,7 @@ Planned Features:
 * Asteroid Regeneration - replace modified voxel files with their original (much smaller) backups on server start if no entities are in the way
 
 Issues:
-Please raise any problems you encounter on github: https://github.com/zrisher/GardenPerformance/issues . Make sure you browse the existing issues first to ensure your concern isn't already listed. Include a pastebin of your log when reporting errors.
+Please raise any problems you encounter on [github issues](https://github.com/zrisher/GardenPerformance/issues). Make sure you browse the existing issues first to ensure your concern isn't already listed. Include a pastebin of your log when reporting errors.
 
 Contributing:
 Contributions are very welcome! 
