@@ -1,5 +1,5 @@
 Garden Performance est conçu pour aider des administrations de serveur à garder leurs serveurs fluides.
-Mod sur [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=500304241)
+Mod sur [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=500304241).
 
 ### EARLY ALPHA
 C'est une première sortie alpha de ce mod. Ne l'utilisez pas S'il vous plaît à moins que vous n'aidiez à le tester. ** **N'UTILISER PAS** Sur n'importe quels mondes où vous n'êtes pas préparés à perdre toute votre sauvegarde - Utilisez-ceci que dans des mondes de test. **
