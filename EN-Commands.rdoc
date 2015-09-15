@@ -15,6 +15,5 @@
 === Setting management
 
 * /gp c observers    # List all observing entities
-* /gp c settings    # Settings management
-* /gp c settings    # List settings
+* /gp c settings    # Settings management and list settings
 * /gp settings set N X    # Set setting N to X
