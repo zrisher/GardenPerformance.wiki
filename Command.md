@@ -1,5 +1,3 @@
-Command :
-
 Concealed grid management :
 
 /gp c concealed    # Concealed grid management
