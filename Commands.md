@@ -7,10 +7,10 @@ Concealed grid management :
 
 Revealed grid management
 
-/gp c revealed    # reavel grid management
-/gp c revealed list    #
-/gp c revealed detail N    #
-/gp c revealed conceal N    #
+/gp c revealed    # Revealed grid management
+/gp c revealed list    # List all revealed grids
+/gp c revealed detail N    # show detail for grid N
+/gp c revealed conceal N    # conceal the Nth grid on the list
 
 Setting management :
 
