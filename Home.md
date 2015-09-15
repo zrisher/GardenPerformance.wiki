@@ -1,7 +1,7 @@
 Garden Performance is designed to help server admins keep their servers running smoothly.
 Mod on [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=500304241)
 
-## EARLY ALPHA:
+# EARLY ALPHA:
 This is an early alpha release of this mod. Please do not use it unless you're helping test it. ** **DO NOT USE** on any worlds where you're not prepared to lose all your stuff - use this in test worlds. **
 
 ### Features:
