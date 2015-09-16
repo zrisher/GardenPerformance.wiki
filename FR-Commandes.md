@@ -1,4 +1,4 @@
-=== Gestion de la dissimulation desstructures  
+=== Gestion de la dissimulation des structures  
 
 * /gp c concealed    # Gestion de la dissimulation des structures.
 * /gp c concealed list   # Lister toutes les structures dissimulées.
