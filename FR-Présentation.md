@@ -11,7 +11,7 @@ C'est une première sortie alpha de ce mod. Ne l'utilisez pas S'il vous plaît �
 * Astéroïde Régénération - Remplacez les astéroïde modifier par leurs originaux (plus petit) Les sauvegardes sur le serveur commencent si aucune entité ne gêne.
 
 ### Questions:
- S'il vous plaît notifier moi n'importe quelles problèmes vous pourriez rencontrez [github Questions](https://github.com/zrisher/GardenPerformance/issues). Assurez-vous de ne pas poster des sujets déjà existants . Incluez un pastebin de votre log qui reporte des erreurs.
+ S'il vous plaît notifier moi n'importe quelles problèmes vous pourriez rencontrez [github questions](https://github.com/zrisher/GardenPerformance/issues). Assurez-vous de ne pas poster des sujets déjà existants . Incluez un pastebin de votre log qui reporte des erreurs.
 
 ### Contribution:
 ### Les contributions sont très bienvenues! 
